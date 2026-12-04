@@ -1,1 +1,0 @@
-# scientific-and-research-activities
