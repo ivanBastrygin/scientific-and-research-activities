@@ -6,7 +6,7 @@
 
 # Scientific and Research Activities
 
-This repository contains my scientific publications and research papers in applied mathematics and mathematical physics.
+This repository contains my scientific publications and research papers in applied mathematics.
 
 ## Scientific Publications
 
